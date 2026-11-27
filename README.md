@@ -9,7 +9,7 @@
 
 ### 👤 About Me
 - 🌱 Computer Engineering @ McMaster University (2023–2027)
-- 🌎 Working across enterprise Java, distributed data pipelines, IoT/firmware, and full-stack web — and building tools for myself along the way
+- 🌎 Working across the software and hardware stack.
 - 🌐 Personal site: [minhazcodes.com](https://www.minhazcodes.com)
 - 🌟 Fun facts: I love working out, cooking, and programming late at night!
 
