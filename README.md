@@ -10,8 +10,7 @@
 ### 👤 About Me
 - 🌱 Computer Engineering @ McMaster University (2023–2027)
 - 🌎 Working across the software and hardware stack.
-- 🌐 Personal site: [minhazcodes.com](https://www.minhazcodes.com)
-- 🌟 Fun facts: I love working out, cooking, and programming late at night!
+- 🌟 Fun facts: I love working out, cooking, and creating.
 
 ---
 
@@ -52,7 +51,8 @@
 
 ---
 
-### 📊 Projects Showcase
+### Cool Old Projects
+(Now I spend more time contributing to open source than building from scratch)
 
 - ✨ **[Crypto Escrow System](https://www.linkedin.com/posts/minhazur-rakin_wow-this-post-was-long-overdue-had-activity-7336959400865079296-DX0D)**: Smart contract-based payments with Stellar, React frontend, and Dockerized Node backend
 - 🔍 **3D Spatial Mapping**: Built 3D indoor scans using microcontrollers and ToF sensors, visualized with Open3D
@@ -61,6 +61,6 @@
 ---
 
 ### ✨ Let's Connect!
-If you're into embedded systems, full-stack dev, robotics, or just want to chat tech or gym routines, feel free to reach out!
+If you're also a dev lets connect!
 
 > "Consistency beats intensity."
